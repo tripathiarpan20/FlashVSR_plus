@@ -1,6 +1,7 @@
 # Core UI
 gradio>=5.49.0,<6.0.0
 gradio-videoslider
+requests==2.33.1
 
 # Core dependencies
 numpy>=2.2.0,<3.0.0
